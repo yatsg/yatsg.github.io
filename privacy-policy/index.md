@@ -1,3 +1,9 @@
+---
+layout: page
+title: Shawarma Rush privacy policy
+description: What Shawarma Rush stores on your device and what Google AdMob may collect.
+---
+
 # Privacy Policy
 
 Last updated: July 9, 2026
