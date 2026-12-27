@@ -6,7 +6,7 @@ description: What Shawarma Rush stores on your device, what the optional world r
 
 # Privacy Policy
 
-Last updated: July 9, 2026
+Last updated: December 28, 2026
 
 Shawarma Rush is a casual mobile game published under the package name `com.luxotick.shawarmarush`.
 
