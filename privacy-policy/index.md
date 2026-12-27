@@ -65,7 +65,7 @@ Google explains how it handles this data here: https://firebase.google.com/suppo
 
 Players can delete local game data by clearing the app's storage from Android settings or by uninstalling the app.
 
-Usage statistics are linked to an installation of the game, not to your name. Uninstalling the game or clearing its storage removes that identifier from your device. Google Analytics deletes the data about single installations after the storage period we have set, currently two months.
+Usage statistics are linked to an installation of the game, not to your name. Uninstalling the game or clearing its storage removes that identifier from your device. Google Analytics deletes the single events after two months. It deletes the data tied to that identifier 14 months after the last activity, because every new activity starts this period again.
 
 To delete ranking scores, delete the data for Shawarma Rush in your Google Play Games profile. Google explains the steps here: https://support.google.com/googleplay/answer/9130646
 
