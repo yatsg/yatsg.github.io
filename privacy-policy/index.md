@@ -50,6 +50,7 @@ The game sends these events:
 - an ad offer appears, is tapped, is watched to the end, or goes away
 - something is built or upgraded, and how long it took to get there
 - the next thing is nearly paid for, a rush or a shift ends, a shop is finished, or money earned while you were away is waiting
+- a short lesson about the game is finished or skipped
 - you leave the game
 
 With each event the game sends how the shop stood at that moment, for example how many things were built and how many minutes you had played. It does not record where you walk or tap.
