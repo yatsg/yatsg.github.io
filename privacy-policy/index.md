@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Shawarma Rush privacy policy
-description: What Shawarma Rush stores on your device, what the optional world ranking sends to Google, and what Google AdMob may collect.
+description: What Shawarma Rush stores on your device, what the optional world ranking and the usage statistics send to Google, and what Google AdMob may collect.
 ---
 
 # Privacy Policy
@@ -12,15 +12,15 @@ Shawarma Rush is a casual mobile game published under the package name `com.luxo
 
 ## Data We Collect
 
-We do not sell personal information, and we have no server that collects it. You can play the whole game without an account or a login. The game does not ask for your email address, phone number, precise location, contacts, photos, or microphone.
+We do not sell personal information, and we have no server of our own that collects it. You can play the whole game without an account or a login. The game does not ask for your email address, phone number, precise location, contacts, photos, or microphone.
 
-The world ranking is optional and uses Google Play Games. What it sends is described below.
+The world ranking is optional and uses Google Play Games. Usage statistics use Google Analytics for Firebase, and you can turn them off. What each of them sends is described below.
 
 ## Local Game Data
 
 Shawarma Rush stores gameplay progress locally on the player's device. This may include game progress, earned in-game cash, purchased upgrades, unlocked areas, settings, and similar gameplay state.
 
-This local save data stays on the device and is not sent to our servers.
+The save file stays on the device. Only the scores and the usage statistics described below leave it.
 
 ## World Ranking (Optional)
 
@@ -44,11 +44,27 @@ Google's policies:
 
 ## Analytics
 
-We do not use a custom analytics service and we do not operate our own backend server for gameplay tracking.
+Shawarma Rush uses Google Analytics for Firebase to count a few moments in the game. We use the numbers to see where players get stuck or stop playing, and where an optional ad would be useful.
+
+The game sends these events:
+- an ad offer appears, is tapped, is watched to the end, or goes away
+- something is built or upgraded, and how long it took to get there
+- the next thing is nearly paid for, a rush or a shift ends, a shop is finished, or money earned while you were away is waiting
+- you leave the game
+
+With each event the game sends how the shop stood at that moment, for example how many things were built and how many minutes you had played. It does not record where you walk or tap.
+
+Google Analytics adds an identifier for this installation of the game, basic information about the device and the app version, and your approximate location (such as country and city), which it works out from the IP address. We have turned off advertising identifiers and advertising features for these statistics.
+
+Where the law asks for your consent, the game sends nothing until you agree. You can turn the statistics off at any time under Usage statistics in the settings of the game. If you said no in the consent form, they are off already and the setting is not shown.
+
+Google explains how it handles this data here: https://firebase.google.com/support/privacy
 
 ## Data Deletion
 
 Players can delete local game data by clearing the app's storage from Android settings or by uninstalling the app.
+
+Usage statistics are linked to an installation of the game, not to your name. Uninstalling the game or clearing its storage removes that identifier from your device. Google Analytics deletes the data about single installations after the storage period we have set, currently two months.
 
 To delete ranking scores, delete the data for Shawarma Rush in your Google Play Games profile. Google explains the steps here: https://support.google.com/googleplay/answer/9130646
 
