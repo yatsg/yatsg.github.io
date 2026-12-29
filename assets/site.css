@@ -7,10 +7,11 @@
   --night:#10161a; --bone:#f0e9da; --fog:#b3bdbc;
   --teal:#11666a; --saffron:#ffb82e; --tahini:#fff1d8; --floor:#f7dca6; --floor-light:#fdebc6; --plum:#2a1a1f;
   --edge:max(1.25rem,calc((100vw - 78rem)/2),env(safe-area-inset-left));
+  --bar:4rem;
   color-scheme:light;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:var(--bar);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--yellow);color:var(--ink);font:400 1.125rem/1.55 Rubik,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,p,ul,figure{margin:0;padding:0}
 ul{list-style:none}
@@ -20,18 +21,19 @@ p{text-wrap:pretty}
 a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:.09em}
 ::selection{background:var(--ink);color:var(--yellow)}
 :focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:4px}
-.skip{position:absolute;left:1rem;top:-5rem;z-index:5;background:var(--ink);color:var(--yellow);padding:.75rem 1rem;border-radius:.5rem}
+.skip{position:fixed;left:1rem;top:-5rem;z-index:11;background:var(--ink);color:var(--yellow);padding:.75rem 1rem;border-radius:.5rem}
 .skip:focus{top:1rem}
 
 /* top bar */
-.top{position:absolute;inset:0 0 auto;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem var(--edge)}
+.top{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:1rem;height:var(--bar);padding:0 var(--edge);background:var(--yellow)}
 .top a{text-decoration:none;font-weight:500;padding:.6rem 0}
-.top nav{display:flex;gap:1.75rem}
+.top nav{display:flex;gap:1.75rem;white-space:nowrap}
 .top nav a:hover{text-decoration:underline}
+.top .lang{font-weight:700;padding-inline:.4rem;margin-inline:-.4rem}
 .top .wordmark{font-weight:900;font-size:1.375rem;letter-spacing:-.02em}
 
 /* hero */
-.hero{position:relative;overflow:clip;min-height:min(100svh,54rem);display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);column-gap:3rem;padding:5.5rem var(--edge) 0}
+.hero{position:relative;overflow:clip;min-height:min(100svh - var(--bar),50rem);display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);column-gap:3rem;padding:1.5rem var(--edge) 0}
 .hero-copy{align-self:center;padding-bottom:4rem;position:relative;z-index:2}
 h1{font-weight:900;font-size:clamp(2.75rem,6.6vw,6rem);line-height:.95;letter-spacing:-.035em;max-width:7.2em}
 .hero-copy>p{font-size:1.25rem;max-width:27em;margin-top:1.5rem}
@@ -93,22 +95,36 @@ figcaption{font-size:1rem;line-height:1.4;margin-top:.625rem}
 .shawarma::before{content:"";position:absolute;z-index:-1;inset:auto 0 0;height:var(--floor-height);border-top:.75rem solid #8e1f1c;background:repeating-conic-gradient(var(--floor) 0 25%,var(--floor-light) 0 50%) 50% 0/calc(var(--tile)*2) calc(var(--tile)*2)}
 .shawarma-copy{align-self:start;padding:2rem 0 calc(var(--floor-height) - 2.5rem)}
 .shawarma h2{font:400 clamp(2.5rem,5.4vw,4.75rem)/.98 Bungee,Rubik,sans-serif;color:var(--saffron);letter-spacing:-.01em}
+.shawarma h2:lang(tr){line-height:1.14}
 .shawarma-copy p{margin-top:1.25rem;max-width:30em}
 .phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;align-items:end}
 .phones figure:nth-child(2){margin-bottom:2.75rem}
+.shot{position:relative;container-type:inline-size}
+.tag{position:absolute;white-space:nowrap;padding:.3rem .55rem;border-radius:.5rem;background:var(--tahini);color:var(--plum);font-weight:500;font-size:clamp(.8125rem,6cqi,1rem);line-height:1.25}
+.pin{position:absolute;width:2px;background:var(--tahini)}
+.pin::after{content:"";position:absolute;left:50%;width:.75rem;height:.75rem;border-radius:50%;background:var(--saffron);border:2px solid var(--plum);translate:-50% -50%}
+.p-bazaar .tag{left:5%;bottom:76%}
+.p-bazaar .pin{left:20%;top:24%;height:11%}
+.p-bazaar .pin::after{top:100%}
+.p-corner .tag{left:5%;top:66%}
+.p-corner .pin{left:43%;top:55.5%;height:11%}
+.p-corner .pin::after,.p-festival .pin::after{top:0}
+.p-festival .tag{right:20%;top:78%}
+.p-festival .pin{left:66%;top:64%;height:14.5%}
 .phones img{width:100%;border-radius:1.5rem;box-shadow:0 1.25rem 2.5rem -1rem rgb(42 26 31/.55)}
 .phones figcaption{color:var(--plum);font-weight:500;text-align:center}
 
 /* close */
 .close{padding:6rem var(--edge) 2.5rem}
 .pledge{font-weight:900;font-size:clamp(2.25rem,5vw,4.25rem);line-height:1;letter-spacing:-.03em;max-width:13em}
+.pledge s{font-weight:500;text-decoration-thickness:.1em}
 .close-links{display:flex;flex-wrap:wrap;gap:0 5rem;margin-top:2.5rem}
 .close-links a{display:inline-block;padding:.45rem 0;font-weight:500}
 .close-links a:hover{text-decoration-thickness:.16em}
 .small{font-size:.9375rem;margin-top:3rem;max-width:48em}
 
 /* text pages */
-.prose{overflow-wrap:anywhere;background:var(--paper);padding:8rem var(--edge) 5rem}
+.prose{overflow-wrap:anywhere;background:var(--paper);padding:4rem var(--edge) 5rem}
 .prose>*{max-width:42rem}
 .prose h1{font-size:clamp(2.5rem,6vw,4rem)}
 .prose h2{font-size:1.5rem;line-height:1.2;margin-top:2.5rem}
@@ -122,9 +138,10 @@ figcaption{font-size:1rem;line-height:1.4;margin-top:.625rem}
   .shawarma-copy{padding-block:0}
 }
 @media (max-width:47.99rem){
+  :root{--bar:3.5rem}
   .top nav{gap:1.1rem}
   .top nav a{font-size:1rem}
-  .hero{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:5.5rem}
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:2rem}
   .hero-copy{padding-bottom:2.5rem}
   .hero-copy>p{font-size:1.125rem;margin-top:1.25rem}
   .bin{--w:min(88%,22rem)}
@@ -142,9 +159,29 @@ figcaption{font-size:1rem;line-height:1.4;margin-top:.625rem}
   .shawarma{padding-bottom:2rem}
   .close{padding-top:4.5rem}
 }
+@media (max-width:30rem){
+  .top .rest{display:none}
+  .top nav{gap:.9rem}
+  .top nav a{font-size:.9375rem}
+  .top .wordmark{font-size:1.1875rem}
+}
 @media (max-width:26rem){
   .picks{display:grid}
-  .top nav a[href="#contact"]{display:none}
+}
+@media (max-width:22.5rem){
+  .top{gap:.5rem;padding-inline:.875rem}
+  .top nav{gap:.6rem}
+  .top nav a{font-size:.875rem}
+  .top .wordmark{font-size:1.0625rem}
+}
+@media (max-height:30rem){
+  :root{--bar:3.25rem}
+  .top{position:relative}
+  html{scroll-padding-top:0}
+}
+@supports (animation-timeline:scroll()){
+  .top{animation:bar-line linear both;animation-timeline:scroll();animation-range:0 4rem}
+  @keyframes bar-line{from{box-shadow:0 0 0 var(--ink)}to{box-shadow:0 2px 0 var(--ink)}}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

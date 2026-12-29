@@ -1,0 +1,87 @@
+# Every text of the front page, the header and the footer, in both languages.
+# The Turkish names and phrases follow the games and their Google Play pages.
+en:
+  locale: en_US
+  home: /
+  title: "YATSG: Yet Another Trash Software Group"
+  description: Yet Another Trash Software Group makes free Android games. Play Nightrot and Shawarma Rush on Google Play.
+  share_alt: The YATSG trash can with a zombie and a shawarma cook climbing out
+  skip: Skip to content
+  nav_label: Main
+  nav_shawarma: Shawarma<span class="rest"> Rush</span>
+  contact: Contact
+  lead: We make free Android games. There are two so far, and you can get both on Google Play.
+  bin: Empty the trash can
+  badge: google-play-badge.png
+  badge_alt: Get GAME on Google Play
+  nightrot:
+    pick: Zombie shooter
+    text: The lights are out and the dead are coming. Hold the windows, turn the power back on and see how many rounds you last.
+    facts: Free, ads are optional. Plays offline.
+    scene_alt: Zombies with glowing yellow eyes walk towards the player through a foggy concrete yard
+    frames:
+      - { name: boss, image: nightrot-boss, text: "A boss every ten rounds.", alt: "A huge stitched-together boss with red eyes swings at the player" }
+      - { name: finisher, image: nightrot-finisher, text: "Too close? Use the knife.", alt: "A zombie with glowing yellow eyes fills the screen as the player stabs it" }
+      - { name: cards, image: nightrot-cards, text: "One upgrade out of three after every round.", alt: "Three upgrade cards: Headhunter, Momentum and Quickstep" }
+      - { name: coop, image: nightrot-coop, text: "Co-op, for when one of you is not enough.", alt: "Two teammates hold a courtyard against a line of zombies" }
+      - { name: shock, image: nightrot-shock, text: "Five elements for your gun. This one is lightning.", alt: "A lightning bolt jumps from one zombie to the next" }
+      - { name: blizzard, image: nightrot-blizzard, text: "A new map every run, sometimes in a blizzard.", alt: "Red-eyed zombies walk out of a snowstorm" }
+  shawarma:
+    name: Shawarma Rush
+    pick: Kebab shop
+    text: Run your own kebab shop with one thumb. Carve the spit, roll the wraps and keep the queue moving.
+    more: Wait for the meat to brown and a golden wrap sells for more than double. Wait too long and you have a queue.
+    facts: Free, ads are optional.
+    shops_label: Shawarma Rush shops
+    shops:
+      - { name: bazaar, image: shawarma-bazaar, title: Old Bazaar, note: "Let the meat brown<br>for golden wraps", alt: "The Old Bazaar shop: two spits behind the counter, guests waiting and round red rugs under the tables" }
+      - { name: corner, image: shawarma-corner, title: Corner Shop, note: "The bubble<br>shows the order", alt: "The Corner Shop at night with four orders waiting at the counter" }
+      - { name: festival, image: shawarma-festival, title: Park Festival, note: "Guests at a table<br>leave a tip", alt: "The Park Festival shop: striped awning, wooden deck and guests eating at picnic tables" }
+  pledge: We provide <s>quality</s> trash software to everyone on the internet.
+  all_games: All our games on Google Play
+  privacy_shawarma: Shawarma Rush privacy policy
+  privacy_nightrot: Nightrot privacy policy
+  small: This site sets no cookies and runs no analytics. Google Play and the Google Play logo are trademarks of Google LLC.
+
+tr:
+  locale: tr_TR
+  home: /tr/
+  title: "YATSG: Yet Another Trash Software Group"
+  description: YATSG ücretsiz Android oyunları yapıyor. Nightrot ve Hızlı Döner'i Google Play'den indirebilirsin.
+  share_alt: YATSG çöp kovası, içinden bir zombi ve bir dönerci çıkıyor
+  skip: İçeriğe geç
+  nav_label: Ana menü
+  nav_shawarma: <span class="rest">Hızlı </span>Döner
+  contact: İletişim
+  lead: Yani bir çöp yazılım grubu daha. Ücretsiz Android oyunları yapıyoruz. Şimdilik iki tane var, ikisi de Google Play'de.
+  bin: Çöp kovasını boşalt
+  badge: google-play-badge-tr.png
+  badge_alt: GAME oyununu Google Play'den indir
+  nightrot:
+    pick: Zombi oyunu
+    text: Işıklar söndü ve ölüler geliyor. Pencereleri tut, gücü yeniden aç, bakalım kaç tur hayatta kalacaksın.
+    facts: Ücretsiz, reklamlar isteğe bağlı. İnternetsiz oynanır.
+    scene_alt: Gözleri sarı parlayan zombiler sisli bir beton avluda oyuncuya doğru yürüyor
+    frames:
+      - { name: boss, image: nightrot-boss, text: "Her on turda bir boss gelir.", alt: "Kırmızı gözlü, dikişli dev bir boss oyuncuya saldırıyor" }
+      - { name: finisher, image: nightrot-finisher, text: "Çok mu yaklaştı? Bıçağı kullan.", alt: "Oyuncu, ekranı kaplayan sarı gözlü bir zombiyi bıçaklıyor" }
+      - { name: cards, image: nightrot-cards-tr, text: "Her turdan sonra üç geliştirmeden birini seç.", alt: "Üç geliştirme kartı: Kelle Avcısı, İvme ve Çevik Adım" }
+      - { name: coop, image: nightrot-coop, text: "Tek başına yetmiyorsan arkadaşlarını çağır.", alt: "İki takım arkadaşı avluyu zombilere karşı savunuyor" }
+      - { name: shock, image: nightrot-shock, text: "Silahın için beş element var. Bu şimşek.", alt: "Şimşek bir zombiden diğerine sıçrıyor" }
+      - { name: blizzard, image: nightrot-blizzard, text: "Her oyunda yeni harita, bazen tipide.", alt: "Kırmızı gözlü zombiler kar fırtınasının içinden çıkıyor" }
+  shawarma:
+    name: Hızlı Döner
+    pick: Dönerci oyunu
+    text: Kendi dönerci dükkânını tek parmakla işlet. Döneri kes, dürümü sar, kuyruğu bekletme.
+    more: Et kızarana kadar beklersen altın dürüm iki katından fazlaya satılır. Fazla beklersen kuyruk uzar.
+    facts: Ücretsiz, reklamlar isteğe bağlı.
+    shops_label: Hızlı Döner dükkânları
+    shops:
+      - { name: bazaar, image: shawarma-bazaar-tr, title: Eski Çarşı, note: "Et kızarınca<br>altın dürüm olur", alt: "Eski Çarşı dükkânı: tezgâhın arkasında iki döner, sırada müşteriler, masaların altında yuvarlak kırmızı halılar" }
+      - { name: corner, image: shawarma-corner-tr, title: Köşe Dükkân, note: "Balonda<br>sipariş görünür", alt: "Gece vakti Köşe Dükkân, tezgâhta dört sipariş bekliyor" }
+      - { name: festival, image: shawarma-festival-tr, title: Park Festivali, note: "Masadaki müşteri<br>bahşiş bırakır", alt: "Park Festivali dükkânı: çizgili tente, ahşap zemin ve piknik masalarında yemek yiyen müşteriler" }
+  pledge: İnternetteki herkese <s>kaliteli</s> çöp yazılım sunuyoruz.
+  all_games: Google Play'deki bütün oyunlarımız
+  privacy_shawarma: Hızlı Döner gizlilik politikası (İngilizce)
+  privacy_nightrot: Nightrot gizlilik politikası
+  small: Bu site çerez kullanmaz ve ziyaretleri takip etmez. Google Play ve Google Play logosu, Google LLC'nin ticari markalarıdır.

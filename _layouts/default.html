@@ -1,21 +1,28 @@
-<!doctype html>
-<html lang="{{ site.lang }}">
+{% assign lang = page.lang | default: site.lang %}{% assign t = site.data.text[lang] %}<!doctype html>
+<html lang="{{ lang }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-{% if page.url == "/" %}{% assign title = "YATSG: Yet Another Trash Software Group" %}{% else %}{% capture title %}{{ page.title }} | YATSG{% endcapture %}{% endif %}
+{% if page.layout == "home" %}{% assign title = t.title %}{% else %}{% capture title %}{{ page.title }} | YATSG{% endcapture %}{% endif %}
 <title>{{ title }}</title>
-<meta name="description" content="{{ page.description | default: site.description }}">
+<meta name="description" content="{{ page.description | default: t.description }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
+{%- if page.layout == "home" %}
+{%- for l in site.data.text %}
+<link rel="alternate" hreflang="{{ l[0] }}" href="{{ l[1].home | absolute_url }}">
+{%- endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+{%- endif %}
+<meta property="og:locale" content="{{ t.locale }}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="YATSG">
 <meta property="og:title" content="{{ title }}">
-<meta property="og:description" content="{{ page.description | default: site.description }}">
+<meta property="og:description" content="{{ page.description | default: t.description }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:image" content="{{ '/assets/og.png' | absolute_url }}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The YATSG trash can with a zombie and a shawarma cook climbing out">
+<meta property="og:image:alt" content="{{ t.share_alt }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#FFC91A">
 <link rel="preload" href="{{ '/assets/fonts/rubik.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
@@ -23,32 +30,39 @@
 {% include head-custom.html %}
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">{{ t.skip }}</a>
 <header class="top">
-  <a class="wordmark" href="{{ '/' | relative_url }}" translate="no">YATSG</a>
-  <nav aria-label="Main">
-    <a href="{{ '/#nightrot' | relative_url }}" translate="no">Nightrot</a>
-    <a href="{{ '/#shawarma-rush' | relative_url }}" translate="no">Shawarma Rush</a>
-    <a href="#contact">Contact</a>
+  <a class="wordmark" href="{{ t.home | relative_url }}" translate="no">YATSG</a>
+  <nav aria-label="{{ t.nav_label }}">
+    <a href="{{ t.home | append: '#nightrot' | relative_url }}" lang="en" translate="no">Nightrot</a>
+    <a href="{{ t.home | append: '#shawarma-rush' | relative_url }}" translate="no">{{ t.nav_shawarma }}</a>
+    <a href="#contact">{{ t.contact }}</a>
+    {%- if page.layout == "home" %}
+    {%- if lang == "tr" %}
+    <a class="lang" href="{{ '/' | relative_url }}" lang="en" hreflang="en" aria-label="English (EN)" translate="no">EN</a>
+    {%- else %}
+    <a class="lang" href="{{ '/tr/' | relative_url }}" lang="tr" hreflang="tr" aria-label="Türkçe (TR)" translate="no">TR</a>
+    {%- endif %}
+    {%- endif %}
   </nav>
 </header>
 <main id="main">
 {{ content }}
 </main>
 <footer class="close" id="contact">
-  <p class="pledge">We provide trash software to everyone on the internet.</p>
+  <p class="pledge">{{ t.pledge }}</p>
   <div class="close-links">
     <ul>
       <li><a href="mailto:yatsgcontact@gmail.com">yatsgcontact@gmail.com</a></li>
       <li><a href="https://github.com/yatsg">GitHub</a></li>
-      <li><a href="https://play.google.com/store/apps/dev?id=7948472086809824770">All our games on Google Play</a></li>
+      <li><a href="https://play.google.com/store/apps/dev?id=7948472086809824770">{{ t.all_games }}</a></li>
     </ul>
     <ul>
-      <li><a href="{{ '/privacy-policy/' | relative_url }}">Shawarma Rush privacy policy</a></li>
-      <li><a href="https://luxotick.github.io/nightrot/privacy.html">Nightrot privacy policy</a></li>
+      <li><a href="{{ '/privacy-policy/' | relative_url }}">{{ t.privacy_shawarma }}</a></li>
+      <li><a href="https://luxotick.github.io/nightrot/privacy.html{% if lang == "tr" %}#tr{% endif %}">{{ t.privacy_nightrot }}</a></li>
     </ul>
   </div>
-  <p class="small">© 2026 YATSG. This site sets no cookies and runs no analytics. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+  <p class="small">© 2026 YATSG. {{ t.small }}</p>
 </footer>
 </body>
 </html>
