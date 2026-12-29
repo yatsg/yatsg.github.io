@@ -6,7 +6,7 @@ description: What Shawarma Rush stores on your device, what the optional world r
 
 # Privacy Policy
 
-Last updated: December 28, 2026
+Last updated: December 29, 2026
 
 Shawarma Rush is a casual mobile game published under the package name `com.luxotick.shawarmarush`.
 
@@ -60,6 +60,18 @@ Google Analytics adds an identifier for this installation of the game, basic inf
 Where the law asks for your consent, the game sends nothing until you agree. You can turn the statistics off at any time under Usage statistics in the settings of the game. If you said no in the consent form, they are off already and the setting is not shown.
 
 Google explains how it handles this data here: https://firebase.google.com/support/privacy
+
+## Surveys
+
+When the game starts, it downloads a small file from this website to see whether there is a survey. The game sends nothing about you or your progress with it. The website is hosted on GitHub Pages, and GitHub logs the IP address of visitors for security purposes: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+
+Taking part is up to you. If you tap TAKE PART, the survey opens in your browser, for example as a Google Form, and the privacy policy of that page applies.
+
+## Bug Reports
+
+REPORT A BUG in the settings opens your mail app with a message to our support address. It already contains the game version, your device model, the system version, your language, and the shop and stars you have. You can change or delete any of it, and nothing is sent until you send the mail yourself.
+
+We then receive your email address and what you wrote through Google Groups. We use them only to answer you and to fix the problem. To have a report deleted, write to the same address.
 
 ## Data Deletion
 
