@@ -41,6 +41,8 @@ en:
   next:
     title: Two more in testing
     text: Both are in closed testing on Google Play, so you can't download them yet.
+    join: "Want to test them? Write to [mail] and tell us which e-mail you use on Google Play."
+    subject: I want to test your games
     games:
       - { name: Bellbearer, image: bellbearer, width: 1080, height: 1080, text: "Beat the Warden, take its bell, and you are the boss the next hero has to beat. One thumb is enough.", facts: "Free, no ads, no purchases. Plays offline.", alt: "A small hero with a red scarf faces the Bell Warden, a giant in a red robe with a bell for a head and a raised hammer" }
       - { name: NotifyHero, image: notifyhero, width: 1170, height: 768, text: "An idle RPG that lives in your notifications. Your hero guards a caravan and keeps fighting while the app is closed.", facts: "Free, no ads, no purchases. Needs internet.", alt: "A knight in a red cape swings his sword at a horse with a burning blue mane, under a red moon" }
@@ -91,6 +93,8 @@ tr:
   next:
     title: İki oyun daha testte
     text: İkisi de Google Play'de kapalı testte, henüz indirilemiyor.
+    join: "Test etmek istersen [mail] adresine yaz, Google Play'de kullandığın e-postayı da ekle."
+    subject: Oyunlarınızı test etmek istiyorum
     games:
       - { name: Bellbearer, image: bellbearer, width: 1080, height: 1080, text: "Bekçiyi yen, çanını tak, sonra kapıyı sıradaki kahramana karşı sen tut. Tek parmak yetiyor.", facts: "Ücretsiz, reklam ve satın alma yok. İnternetsiz oynanır.", alt: "Kırmızı atkılı küçük bir kahraman, başı çan olan kırmızı cüppeli dev Çan Bekçisi'nin karşısında, bekçinin çekici havada" }
       - { name: NotifyHero, image: notifyhero, width: 1170, height: 768, text: "Bildirimlerinde yaşayan bir RPG. Kahramanın bir kervanı koruyor ve uygulama kapalıyken de dövüşüyor.", facts: "Ücretsiz, reklam ve satın alma yok. İnternet gerekir.", alt: "Kırmızı pelerinli bir şövalye, kızıl ayın altında yelesi mavi alevle yanan bir ata kılıç sallıyor" }

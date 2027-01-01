@@ -121,6 +121,9 @@ figcaption{font-size:1rem;line-height:1.4;margin-top:.625rem}
 .next{background:#130e1b;color:var(--bone);padding:5rem var(--edge) 5.5rem}
 .next>h2{font-weight:900;font-size:clamp(2.25rem,4.4vw,3.5rem);line-height:1;letter-spacing:-.03em}
 .next>p{margin-top:1rem;color:#c3bacd}
+.next>.join{margin-top:.5rem}
+.join a{color:var(--bone);font-weight:500;white-space:nowrap}
+.join a:hover{text-decoration-thickness:.16em}
 .next-games{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5234fr);gap:3rem;margin-top:3rem}
 .next-games img{width:100%;border-radius:.5rem}
 .next-games h3{font-weight:400;margin-top:1.5rem}

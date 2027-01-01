@@ -68,6 +68,8 @@ layout: default
 <section class="next" id="next" aria-labelledby="next-title">
   <h2 id="next-title">{{ t.next.title }}</h2>
   <p>{{ t.next.text }}</p>
+  {%- capture mail %}<a href="mailto:yatsgcontact@gmail.com?subject={{ t.next.subject | uri_escape }}">yatsgcontact@gmail.com</a>{% endcapture %}
+  <p class="join">{{ t.next.join | replace: '[mail]', mail }}</p>
   <div class="next-games">
     {%- for g in t.next.games %}
     <article class="n-{{ g.image }}">
