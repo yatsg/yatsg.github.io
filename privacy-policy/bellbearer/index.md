@@ -16,7 +16,7 @@ Bellbearer is a free mobile game published under the package name `com.yatsg.bel
 
 We have no server and collect nothing ourselves. The game has no ads, no purchases and no usage statistics, and you can play all of it without an account.
 
-From version 0.7.0 on there is an optional world ranking with achievements. It uses Google Play Games and is described below. Earlier versions have no ranking and no permission to use the internet, so they cannot send anything from your phone.
+From version 0.7.0 on there is an optional world ranking with achievements. It uses Google Play Games and is described below. Earlier versions have no ranking and send nothing from your phone.
 
 ## World ranking and achievements (optional)
 
@@ -43,7 +43,7 @@ The game saves your progress, records and settings (language, music, sound) in i
 
 ## Permissions
 
-The game uses vibration for the hits in a fight. From version 0.7.0 on it also has permission to use the internet and to see whether there is a connection. Both are there for the ranking.
+The game uses vibration for the hits in a fight. It asks for no other permission. The ranking goes through Google Play services, which is already on your phone, so the game itself has no permission to use the internet.
 
 ## Google Play
 

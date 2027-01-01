@@ -17,7 +17,7 @@ Bellbearer, `com.yatsg.bellbearer` paket adıyla yayımlanan ücretsiz bir mobil
 
 Sunucumuz yok, kendimiz hiçbir veri toplamıyoruz. Oyunda reklam, satın alma ve kullanım istatistiği bulunmuyor. Oyunun tamamını hesap açmadan oynayabilirsin.
 
-0.7.0 sürümünden itibaren isteğe bağlı bir dünya sıralaması ve başarımlar var. Bunlar Google Play Games'i kullanır, ayrıntısı aşağıda. Önceki sürümlerde sıralama ve internet izni yok, bu yüzden telefonundan dışarıya bir şey gönderemezler.
+0.7.0 sürümünden itibaren isteğe bağlı bir dünya sıralaması ve başarımlar var. Bunlar Google Play Games'i kullanır, ayrıntısı aşağıda. Önceki sürümlerde sıralama yok ve telefonundan dışarıya bir şey gönderilmez.
 
 ## Dünya sıralaması ve başarımlar (isteğe bağlı)
 
@@ -44,7 +44,7 @@ Oyun ilerlemeni, rekorlarını ve ayarlarını (dil, müzik, ses) telefonundaki 
 
 ## İzinler
 
-Oyun, dövüşteki vuruşlar için titreşimi kullanır. 0.7.0 sürümünden itibaren internet izni ve bağlantı olup olmadığını görme izni de var. İkisi de sıralama içindir.
+Oyun, dövüşteki vuruşlar için titreşimi kullanır. Başka izin istemez. Sıralama, telefonunda zaten bulunan Google Play hizmetleri üzerinden çalışır, bu yüzden oyunun kendisinde internet izni yok.
 
 ## Google Play
 
