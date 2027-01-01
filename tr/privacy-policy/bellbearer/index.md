@@ -2,7 +2,7 @@
 layout: page
 lang: tr
 title: Bellbearer gizlilik politikası
-description: Bellbearer veri toplamaz. Kayıt telefonunda kalır.
+description: Bellbearer telefonunda ne saklar, isteğe bağlı dünya sıralaması Google Play Games'e ne gönderir.
 ---
 
 # Bellbearer gizlilik politikası
@@ -15,7 +15,28 @@ Bellbearer, `com.yatsg.bellbearer` paket adıyla yayımlanan ücretsiz bir mobil
 
 ## Topladığımız veriler
 
-Yok. Oyunda hesap, reklam, satın alma ve kullanım istatistiği bulunmuyor. Oyun internet izni istemediği için telefonundan dışarıya bir şey gönderemez.
+Sunucumuz yok, kendimiz hiçbir veri toplamıyoruz. Oyunda reklam, satın alma ve kullanım istatistiği bulunmuyor. Oyunun tamamını hesap açmadan oynayabilirsin.
+
+0.7.0 sürümünden itibaren isteğe bağlı bir dünya sıralaması ve başarımlar var. Bunlar Google Play Games'i kullanır, ayrıntısı aşağıda. Önceki sürümlerde sıralama ve internet izni yok, bu yüzden telefonundan dışarıya bir şey gönderemezler.
+
+## Dünya sıralaması ve başarımlar (isteğe bağlı)
+
+KATIL'a dokunana kadar sıralama kapalıdır. Hiç katılmazsan oyun oturum açmaz ve Google Play Games'e hiçbir şey göndermez.
+
+Katılırsan Google Play Games, Play Games profilinle oturum açar. Oyun bundan sonra şunları gönderir:
+
+- en iyi Elden Ele sonucun (yendiğin boss sayısı ve süre)
+- Bekçi olarak art arda en çok kaç kahraman durdurduğun
+- kazandığın başarımlar
+- her sonuçla birlikte oyunun sürüm numarası
+
+Katılmadan önceki sonuçların da buna dahildir. Google bunları profilinle birlikte saklar. Profilinin gizlilik ayarlarına göre diğer oyuncular Play Games adını, resmini ve sonuçlarını görebilir. Google'a giden bağlantı şifrelidir.
+
+Sıralamadaki arkadaş listesi Google Play Games'ten gelir. Oyun bunu göstermeden önce Google senden izin ister. Listeyi kopyalamayız ve saklamayız.
+
+Google Play Games, hizmetini ayakta tutmak için analiz ve tanılama verisi de toplar. Google bunu burada anlatıyor: https://developer.android.com/games/pgs/data-collection
+
+Sıralamadan oyunun içinden istediğin zaman çıkabilirsin. Oyun o andan sonra sonuç göndermez. Daha önce gönderilenler, sen silene kadar Google Play Games'te kalır. Silmek için Play Games profilinden Bellbearer'ın verilerini sil: https://support.google.com/googleplay/answer/9130646
 
 ## Telefonunda kalanlar
 
@@ -23,7 +44,7 @@ Oyun ilerlemeni, rekorlarını ve ayarlarını (dil, müzik, ses) telefonundaki 
 
 ## İzinler
 
-Oyunun kullandığı tek izin titreşim. Dövüşteki vuruşlar için kullanılır.
+Oyun, dövüşteki vuruşlar için titreşimi kullanır. 0.7.0 sürümünden itibaren internet izni ve bağlantı olup olmadığını görme izni de var. İkisi de sıralama içindir.
 
 ## Google Play
 
@@ -31,11 +52,11 @@ Oyunu Google Play'den yüklersin. Bu kısmı Google kendi politikasına göre y�
 
 ## Çocuklar
 
-Oyun 13 yaş ve üzeri için hazırlandı. Yaşı ne olursa olsun kimseden veri toplamaz.
+Oyun 13 yaş ve üzeri için hazırlandı. Sıralama herkes için isteğe bağlıdır.
 
 ## Değişiklikler
 
-İleride bir sürüm veri işlemeye başlarsa, o sürüm çıkmadan önce bu sayfayı ve üstteki tarihi güncelleriz.
+İleride bir sürüm verileri başka türlü işlerse, o sürüm çıkmadan önce bu sayfayı ve üstteki tarihi güncelleriz.
 
 ## İletişim
 

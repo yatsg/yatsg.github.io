@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Bellbearer privacy policy
-description: Bellbearer collects no data. The save stays on your phone.
+description: What Bellbearer keeps on your phone, and what the optional world ranking sends to Google Play Games.
 ---
 
 # Bellbearer privacy policy
@@ -14,7 +14,28 @@ Bellbearer is a free mobile game published under the package name `com.yatsg.bel
 
 ## Data we collect
 
-None. The game has no account, no ads, no purchases and no usage statistics. It does not ask for permission to use the internet, so it cannot send anything from your phone.
+We have no server and collect nothing ourselves. The game has no ads, no purchases and no usage statistics, and you can play all of it without an account.
+
+From version 0.7.0 on there is an optional world ranking with achievements. It uses Google Play Games and is described below. Earlier versions have no ranking and no permission to use the internet, so they cannot send anything from your phone.
+
+## World ranking and achievements (optional)
+
+The ranking is off until you tap JOIN. If you never join, the game does not sign you in and sends nothing to Google Play Games.
+
+If you join, Google Play Games signs you in with your Play Games profile. The game then sends:
+
+- your best Pass the Bell result (bosses beaten and time)
+- the most heroes you have stopped in a row as the Warden
+- the achievements you have earned
+- the version number of the game, along with each result
+
+This includes results from before you joined. Google stores them with your profile. Other players can see your Play Games name, picture and results, depending on the privacy settings of your profile. The connection to Google is encrypted.
+
+The friends list in the ranking comes from Google Play Games, and Google asks for your permission before the game can show it. We do not copy or store it.
+
+Google Play Games also collects analytics and diagnostics data to keep its service stable. Google describes this at https://developer.android.com/games/pgs/data-collection
+
+You can leave the ranking in the game at any time. The game then stops sending results. What was already sent stays with Google Play Games until you delete it. To do that, delete the data for Bellbearer in your Play Games profile: https://support.google.com/googleplay/answer/9130646
 
 ## What stays on your phone
 
@@ -22,7 +43,7 @@ The game saves your progress, records and settings (language, music, sound) in i
 
 ## Permissions
 
-The only permission that the game uses is vibration, for the hits in a fight.
+The game uses vibration for the hits in a fight. From version 0.7.0 on it also has permission to use the internet and to see whether there is a connection. Both are there for the ranking.
 
 ## Google Play
 
@@ -30,11 +51,11 @@ You install the game from Google Play. Google handles that under its own policy,
 
 ## Children
 
-The game is meant for players aged 13 and over. It collects no data from anyone, whatever their age.
+The game is meant for players aged 13 and over. The ranking is optional for everyone.
 
 ## Changes
 
-If a later version starts to handle data, we will update this page and the date at the top before that version comes out.
+If a later version handles data in another way, we will update this page and the date at the top before that version comes out.
 
 ## Contact
 
