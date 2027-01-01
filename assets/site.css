@@ -1,6 +1,9 @@
 @font-face{font-family:Rubik;src:url(fonts/rubik.woff2) format("woff2");font-weight:300 900;font-display:swap}
 @font-face{font-family:"Bebas Neue";src:url(fonts/bebas-neue.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Bungee;src:url(fonts/bungee.woff2) format("woff2");font-display:swap}
+/* these two hold only the letters of their game's name */
+@font-face{font-family:"Jacquard 24";src:url(fonts/jacquard24-title.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Jersey 15";src:url(fonts/jersey15-title.woff2) format("woff2");font-display:swap}
 
 :root{
   --ink:#17181c; --yellow:#ffc91a; --paper:#fbf6e6;
@@ -13,7 +16,7 @@
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:var(--bar);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--yellow);color:var(--ink);font:400 1.125rem/1.55 Rubik,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-h1,h2,p,ul,figure{margin:0;padding:0}
+h1,h2,h3,p,ul,figure{margin:0;padding:0}
 ul{list-style:none}
 img,svg{display:block;max-width:100%;height:auto}
 h1,h2,.pledge{text-wrap:balance}
@@ -114,6 +117,18 @@ figcaption{font-size:1rem;line-height:1.4;margin-top:.625rem}
 .phones img{width:100%;border-radius:1.5rem;box-shadow:0 1.25rem 2.5rem -1rem rgb(42 26 31/.55)}
 .phones figcaption{color:var(--plum);font-weight:500;text-align:center}
 
+/* games in testing: the two pictures are 1:1 and 195:128, so these columns give them one height */
+.next{background:#130e1b;color:var(--bone);padding:5rem var(--edge) 5.5rem}
+.next>h2{font-weight:900;font-size:clamp(2.25rem,4.4vw,3.5rem);line-height:1;letter-spacing:-.03em}
+.next>p{margin-top:1rem;color:#c3bacd}
+.next-games{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5234fr);gap:3rem;margin-top:3rem}
+.next-games img{width:100%;border-radius:.5rem}
+.next-games h3{font-weight:400;margin-top:1.5rem}
+.n-bellbearer h3{font-size:3.75rem;line-height:1;font-family:"Jacquard 24",Rubik,serif;color:#f0c66a}
+.n-notifyhero h3{font-size:3.75rem;line-height:1;font-family:"Jersey 15",Rubik,sans-serif;color:#ff6b57}
+.next-games p{margin-top:.75rem;max-width:30em}
+.next-games .facts{color:#c3bacd}
+
 /* close */
 .close{padding:6rem var(--edge) 2.5rem}
 .pledge{font-weight:900;font-size:clamp(2.25rem,5vw,4.25rem);line-height:1;letter-spacing:-.03em;max-width:13em}
@@ -138,6 +153,10 @@ figcaption{font-size:1rem;line-height:1.4;margin-top:.625rem}
   .shawarma-copy{padding-block:0}
 }
 @media (max-width:47.99rem){
+  .top .wide{display:none}
+  .next{padding-block:4rem}
+  .next-games{grid-template-columns:minmax(0,1fr);margin-top:2.25rem}
+  .next-games h3{margin-top:1.1rem}
   :root{--bar:3.5rem}
   .top nav{gap:1.1rem}
   .top nav a{font-size:1rem}

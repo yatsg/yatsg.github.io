@@ -36,6 +36,7 @@
   <nav aria-label="{{ t.nav_label }}">
     <a href="{{ t.home | append: '#nightrot' | relative_url }}" lang="en" translate="no">Nightrot</a>
     <a href="{{ t.home | append: '#shawarma-rush' | relative_url }}" translate="no">{{ t.nav_shawarma }}</a>
+    <a class="wide" href="{{ t.home | append: '#next' | relative_url }}">{{ t.nav_next }}</a>
     <a href="#contact">{{ t.contact }}</a>
     {%- if page.layout == "home" %}
     {%- if lang == "tr" %}
@@ -62,7 +63,7 @@
       <li><a href="https://luxotick.github.io/nightrot/privacy.html{% if lang == "tr" %}#tr{% endif %}">{{ t.privacy_nightrot }}</a></li>
     </ul>
   </div>
-  <p class="small">© 2026 YATSG. {{ t.small }}</p>
+  <p class="small">© 2026–2027 YATSG. {{ t.small }}</p>
 </footer>
 </body>
 </html>

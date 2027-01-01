@@ -64,4 +64,19 @@ layout: default
     {%- endfor %}
   </div>
 </section>
+
+<section class="next" id="next" aria-labelledby="next-title">
+  <h2 id="next-title">{{ t.next.title }}</h2>
+  <p>{{ t.next.text }}</p>
+  <div class="next-games">
+    {%- for g in t.next.games %}
+    <article class="n-{{ g.image }}">
+      <img src="{{ '/assets/games/' | append: g.image | append: '.webp' | relative_url }}" width="{{ g.width }}" height="{{ g.height }}" loading="lazy" decoding="async" alt="{{ g.alt }}">
+      <h3 lang="en" translate="no">{{ g.name }}</h3>
+      <p>{{ g.text }}</p>
+      <p class="facts">{{ g.facts }}</p>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
 <script src="{{ '/assets/bin.js' | relative_url }}" defer></script>
