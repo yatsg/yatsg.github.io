@@ -52,6 +52,12 @@
 </main>
 <footer class="close" id="contact">
   <p class="pledge">{{ t.pledge }}</p>
+  <h2 class="follow" id="follow">{{ t.follow }}</h2>
+  <ul class="socials" aria-labelledby="follow">
+    {%- for s in site.data.socials %}
+    <li><a href="{{ s.url }}" rel="me" lang="en" translate="no"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="{{ s.icon }}"/></svg>{{ s.name }}</a></li>
+    {%- endfor %}
+  </ul>
   <div class="close-links">
     <ul>
       <li><a href="mailto:yatsgcontact@gmail.com">yatsgcontact@gmail.com</a></li>

@@ -47,6 +47,7 @@ en:
       - { name: Bellbearer, image: bellbearer, width: 1080, height: 1080, text: "Beat the Warden, take its bell, and you are the boss the next hero has to beat. One thumb is enough.", facts: "Free, no ads, no purchases. Plays offline.", alt: "A small hero with a red scarf faces the Bell Warden, a giant in a red robe with a bell for a head and a raised hammer" }
       - { name: NotifyHero, image: notifyhero, width: 1170, height: 768, text: "An idle RPG that lives in your notifications. Your hero guards a caravan and keeps fighting while the app is closed.", facts: "Free, no ads, no purchases. Needs internet.", alt: "A knight in a red cape swings his sword at a horse with a burning blue mane, under a red moon" }
   pledge: We provide <s>quality</s> trash software to everyone on the internet.
+  follow: Follow our socials
   all_games: All our games on Google Play
   privacy_shawarma: Shawarma Rush privacy policy
   privacy_nightrot: Nightrot privacy policy
@@ -99,6 +100,7 @@ tr:
       - { name: Bellbearer, image: bellbearer, width: 1080, height: 1080, text: "Bekçiyi yen, çanını tak, sonra kapıyı sıradaki kahramana karşı sen tut. Tek parmak yetiyor.", facts: "Ücretsiz, reklam ve satın alma yok. İnternetsiz oynanır.", alt: "Kırmızı atkılı küçük bir kahraman, başı çan olan kırmızı cüppeli dev Çan Bekçisi'nin karşısında, bekçinin çekici havada" }
       - { name: NotifyHero, image: notifyhero, width: 1170, height: 768, text: "Bildirimlerinde yaşayan bir RPG. Kahramanın bir kervanı koruyor ve uygulama kapalıyken de dövüşüyor.", facts: "Ücretsiz, reklam ve satın alma yok. İnternet gerekir.", alt: "Kırmızı pelerinli bir şövalye, kızıl ayın altında yelesi mavi alevle yanan bir ata kılıç sallıyor" }
   pledge: İnternetteki herkese <s>kaliteli</s> çöp yazılım sunuyoruz.
+  follow: Sosyal medyada bizi takip et
   all_games: Google Play'deki bütün oyunlarımız
   privacy_shawarma: Hızlı Döner gizlilik politikası (İngilizce)
   privacy_nightrot: Nightrot gizlilik politikası

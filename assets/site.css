@@ -136,6 +136,13 @@ figcaption{font-size:1rem;line-height:1.4;margin-top:.625rem}
 .close{padding:6rem var(--edge) 2.5rem}
 .pledge{font-weight:900;font-size:clamp(2.25rem,5vw,4.25rem);line-height:1;letter-spacing:-.03em;max-width:13em}
 .pledge s{font-weight:500;text-decoration-thickness:.1em}
+.follow{font-weight:700;font-size:1.375rem;line-height:1.2;margin-top:3rem}
+.socials{display:flex;gap:.75rem;margin-top:1rem}
+.socials a{display:flex;align-items:center;justify-content:center;gap:.7rem;padding:.8rem 1.3rem .8rem 1.1rem;border-radius:1rem;background:var(--ink);color:var(--paper);font-weight:500;line-height:1.25;text-decoration:none;transition:background-color .15s,transform .15s}
+.socials a:hover{background:#2c2e35}
+.socials a:active{transform:scale(.97)}
+.socials a:focus-visible{outline-color:var(--ink);border-radius:1rem}
+.socials svg{flex:none}
 .close-links{display:flex;flex-wrap:wrap;gap:0 5rem;margin-top:2.5rem}
 .close-links a{display:inline-block;padding:.45rem 0;font-weight:500}
 .close-links a:hover{text-decoration-thickness:.16em}
@@ -186,6 +193,8 @@ figcaption{font-size:1rem;line-height:1.4;margin-top:.625rem}
   .top nav{gap:.9rem}
   .top nav a{font-size:.9375rem}
   .top .wordmark{font-size:1.1875rem}
+  .socials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
+  .socials a{flex-direction:column;gap:.4rem;padding:.8rem .25rem .7rem;font-size:.9375rem}
 }
 @media (max-width:26rem){
   .picks{display:grid}
